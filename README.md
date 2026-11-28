@@ -79,34 +79,52 @@ You can click the Preview link to take a look at your changes.
 <!-- ![Metrics](https://metrics.lecoq.io/CHH3213?template=classic&isocalendar=1&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&isocalendar=false&isocalendar.duration=half-year&config.timezone=Asia%2FShanghai) -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-70%20hrs%203%20mins-blue?style=flat)
-
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    35 mins             █████████████████████████   100.00 % 
+JavaScript               2 hrs 37 mins       ████████░░░░░░░░░░░░░░░░░   32.03 % 
+Other                    2 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   26.78 % 
+Python                   1 hr 59 mins        ██████░░░░░░░░░░░░░░░░░░░   24.33 % 
+Markdown                 1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 8 hrs 10 mins (100.0%)
+
+✍️ 1,615 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 4,791,656 Input Tokens, 714,888 Output Tokens
+
+💵 $15.42 Estimated AI Cost This Week
+
+🧠 7 AI Sessions, 67 AI Prompts
+
+GPT                      1,649 lines         █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 100 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   16 repos            ██████████░░░░░░░░░░░░░░░   40.00 % 
-C++                      8 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-Jupyter Notebook         3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+Python                   16 repos            ██████████░░░░░░░░░░░░░░░   39.02 % 
+C++                      8 repos             █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
+JavaScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Jupyter Notebook         3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
 ```
 
 
 
 
- Last Updated on 31/10/2026 21:45:58 UTC
+ Last Updated on 28/11/2026 08:04:53 UTC
 <!--END_SECTION:waka--> 
 
