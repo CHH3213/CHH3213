@@ -85,33 +85,30 @@ You can click the Preview link to take a look at your changes.
 
 ```text
 💬 Programming Languages: 
-JavaScript               2 hrs 37 mins       ████████░░░░░░░░░░░░░░░░░   32.60 % 
-Other                    2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
-Python                   1 hr 59 mins        ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
-Markdown                 1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Other                    2 hrs 2 mins        ████████████████████░░░░░   81.41 % 
+Python                   28 mins             █████░░░░░░░░░░░░░░░░░░░░   18.59 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 1 min (100.0%)
+⏱ AI Coding Time: 2 hrs 30 mins (100.0%)
 
-✍️ 1,615 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 4,723,967 Input Tokens, 713,135 Output Tokens
+🔤 1,663,827 Input Tokens, 320,314 Output Tokens
 
-💵 $15.39 Estimated AI Cost This Week
+💵 $1.86 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 64 AI Prompts
+🧠 4 AI Sessions, 25 AI Prompts
 
-GPT                      1,649 lines         █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 103 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 101 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -127,6 +124,6 @@ Jupyter Notebook         3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 23:49:25 UTC
+ Last Updated on 30/11/2026 00:33:26 UTC
 <!--END_SECTION:waka--> 
 
