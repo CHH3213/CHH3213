@@ -79,38 +79,38 @@ You can click the Preview link to take a look at your changes.
 <!-- ![Metrics](https://metrics.lecoq.io/CHH3213?template=classic&isocalendar=1&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&isocalendar=false&isocalendar.duration=half-year&config.timezone=Asia%2FShanghai) -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-86%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-87%20hrs%2021%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-JavaScript               8 hrs 16 mins       █████████████████████░░░░   82.48 % 
-Text                     55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
-Markdown                 42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
-Other                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+JavaScript               7 hrs 57 mins       ███████████████████░░░░░░   77.07 % 
+Text                     55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
+Markdown                 42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+C++                      28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 2 mins (99.94%)
+⏱ AI Coding Time: 9 hrs 38 mins (93.32%)
 
-✍️ 2,798 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,710 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,473,674 Input Tokens, 832,603 Output Tokens
+🔤 4,306,263 Input Tokens, 796,427 Output Tokens
 
-💵 $153.20 Estimated AI Cost This Week
+💵 $150.80 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 61 AI Prompts
+🧠 12 AI Sessions, 56 AI Prompts
 
-GPT                      2,853 lines         █████████████████████████   100.00 % 
+GPT                      2,765 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 754 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📄 Detailed Prompter — average 802 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -127,6 +127,6 @@ Jupyter Notebook         3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 08:36:24 UTC
+ Last Updated on 02/12/2026 15:11:53 UTC
 <!--END_SECTION:waka--> 
 
