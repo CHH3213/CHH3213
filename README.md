@@ -85,11 +85,11 @@ You can click the Preview link to take a look at your changes.
 
 ```text
 💬 Programming Languages: 
-C++                      2 hrs 5 mins        █████████████░░░░░░░░░░░░   50.13 % 
-Python                   2 hrs 2 mins        ████████████░░░░░░░░░░░░░   48.90 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
-Objective-C              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+C++                      3 hrs 13 mins       ████████████░░░░░░░░░░░░░   47.95 % 
+Python                   2 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   30.37 % 
+JavaScript               42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
+Objective-C              36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -111,6 +111,6 @@ Jupyter Notebook         3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 08:05:01 UTC
+ Last Updated on 15/12/2026 14:14:14 UTC
 <!--END_SECTION:waka--> 
 
